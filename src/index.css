@@ -1,0 +1,208 @@
+/* ARQUIVO: src/index.css */
+
+/* Reset Básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #f8f9fa;
+}
+
+/* --- Cabeçalho Verde --- */
+.main-header {
+  background-color: #188038;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon-sheet {
+  font-size: 24px;
+}
+
+.title-group h1 {
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.title-group small {
+  font-size: 12px;
+  opacity: 0.8;
+  display: block;
+}
+
+.header-right {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* --- Botões --- */
+.date-picker {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+}
+
+.btn {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+}
+
+.btn-blue {
+  background-color: #1a73e8;
+  color: white;
+}
+
+.btn-white {
+  background-color: white;
+  color: #188038;
+}
+
+/* --- Abas de Navegação --- */
+.tabs-nav {
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+  padding: 0 20px;
+}
+
+.tabs-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  padding: 0;
+  margin: 0;
+}
+
+.tabs-nav li {
+  padding: 15px 0;
+  font-size: 14px;
+  color: #5f6368;
+  cursor: pointer;
+  position: relative;
+}
+
+.tabs-nav li.active {
+  color: #188038;
+  font-weight: bold;
+  border-bottom: 3px solid #188038;
+}
+
+/* --- Área de Conteúdo --- */
+.content-area {
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.input-card {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+  width: 100%;
+  max-width: 800px;
+}
+
+/* --- Input e Botão Adicionar --- */
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  outline: none;
+}
+
+.input-group input:focus {
+  border-color: #188038;
+}
+
+.btn-add {
+  background-color: #188038;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-add:hover {
+  background-color: #13662d;
+}
+
+/* --- Tabela --- */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.data-table th {
+  text-align: left;
+  padding: 12px 10px;
+  background-color: #f8f9fa;
+  font-size: 13px;
+  color: #5f6368;
+  font-weight: 600;
+  border-bottom: 1px solid #dadce0;
+}
+
+.data-table td {
+  padding: 15px 10px;
+  border-bottom: 1px solid #f1f3f4;
+  font-size: 14px;
+  color: #3c4043;
+  vertical-align: middle;
+}
+
+.lines-col {
+  color: #5f6368;
+  font-family: monospace;
+}
+
+.btn-delete {
+  background: none;
+  border: none;
+  color: #ea4335;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 5px;
+  border-radius: 50%;
+}
+
+.btn-delete:hover {
+  background-color: #fce8e6;
+}
